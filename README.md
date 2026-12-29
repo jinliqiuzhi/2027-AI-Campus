@@ -1,8 +1,8 @@
 # 2027 人工智能校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的人工智能方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **153** 个，每天自动更新。
+最近 30 天企业官网新发布的人工智能方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **160** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>153</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/ai.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_ai_campus">锦鲤求职 · 人工智能校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>160</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/ai.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_ai_campus">锦鲤求职 · 人工智能校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/ai.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_ai_campus">
@@ -30,20 +30,23 @@
 
 ## 目录
 
-- [大模型算法](#大模型算法)（47）
-- [算法工程师](#算法工程师)（21）
+- [大模型算法](#大模型算法)（50）
+- [算法工程师](#算法工程师)（22）
 - [规控算法](#规控算法)（17）
 - [图像算法](#图像算法)（15）
-- [机器学习](#机器学习)（13）
+- [机器学习](#机器学习)（14）
+- [高性能计算工程师](#高性能计算工程师)（9）
 - [算法研究员](#算法研究员)（9）
-- [高性能计算工程师](#高性能计算工程师)（8）
 - [SLAM算法](#slam算法)（5）
-- [其他](#其他)（18）
+- [其他](#其他)（19）
 
 ## 大模型算法
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **上海振华重工** | **[2027届校招研究总院实验室算法部署工程师（深度学习模型部署方向）(J49633)](https://jinliqiuzhi.com/jobs/1228130.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 上海 | 2026-12-28 | — |
+| **腾讯** | **[混元AIGC算法研究员（泛校招）（北京）](https://jinliqiuzhi.com/jobs/1228823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京 | 2026-12-28 | — |
+| **小米** | **[算法工程师-2027届](https://jinliqiuzhi.com/jobs/1227606.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京 | 2026-12-24 | — |
 | **中远海运科技** | **[算法工程师-智能体方向（27年软件中心）](https://jinliqiuzhi.com/jobs/1224011.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京、上海 | 2026-12-24 | — |
 | ↳ | **[算法工程师-智能体方向（27年软件中心）](https://jinliqiuzhi.com/jobs/1223652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京、上海 | 2026-12-24 | — |
 | **Apple** | **[Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)](https://jinliqiuzhi.com/jobs/1222104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | — | 2026-12-23 | — |
@@ -87,7 +90,7 @@
 | ↳ | **[智能体技术工程师](https://jinliqiuzhi.com/jobs/1186208.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京 | 2026-12-02 | — |
 | **岚图汽车科技** | **[追光-世界模型](https://jinliqiuzhi.com/jobs/1188726.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 武汉 | 2026-12-02 | — |
 | **小米** | **[AI4S方向--大模型-2027届](https://jinliqiuzhi.com/jobs/1185679.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京 | 2026-12-01 | — |
-| **北电数智** | **[研发工程师（智能工业）](https://jinliqiuzhi.com/jobs/1186245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京 | 2026-12-01 | — |
+| **北电数智** | **[全栈研发工程师（智能工业）](https://jinliqiuzhi.com/jobs/1186245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 北京 | 2026-12-01 | — |
 | **蚂蚁集团** | **[【蚂蚁星】Personal Agent 与大模型强化学习-灵光-27届](https://jinliqiuzhi.com/jobs/1181488.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 杭州 | 2026-12-01 | — |
 | **岚图汽车科技** | **[追光-VLM/VLA大模型](https://jinliqiuzhi.com/jobs/1188732.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 武汉 | 2026-12-01 | — |
 | ↳ | **[追光-车载数字人大模型（武汉/北京）](https://jinliqiuzhi.com/jobs/1188731.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95)** | 武汉、北京 | 2026-12-01 | — |
@@ -96,6 +99,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中远海运** | **[AI算法工程师（气象导航方向）](https://jinliqiuzhi.com/jobs/1227323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州、深圳 | 2026-12-28 | — |
 | **海柔创新** | **[运筹优化算法工程师/Applied Algorithm Engineer (OR/Robot Fleet Scheduling)(J12997)](https://jinliqiuzhi.com/jobs/1225018.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-24 | — |
 | **澳柯玛** | **[数字AI工程师(J10618)](https://jinliqiuzhi.com/jobs/1218023.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 青岛 | 2026-12-21 | — |
 | **中远海运** | **[AI算法工程师（气象导航方向）](https://jinliqiuzhi.com/jobs/1217285.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州、深圳 | 2026-12-21 | — |
@@ -112,7 +116,7 @@
 | **中煤科工集团沈阳设计研究院** | **[露天矿智能化研发人员（软件专业）](https://jinliqiuzhi.com/jobs/1184019.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 沈阳 | 2026-12-03 | — |
 | **浙江大学绍兴研究院** | **[电力算法工程师](https://jinliqiuzhi.com/jobs/1188574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 绍兴 | 2026-12-03 | — |
 | **三一集团** | **[电池算法工程师](https://jinliqiuzhi.com/jobs/1191053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-01 | — |
-| **北电数智** | **[研发工程师（AI4S方向）](https://jinliqiuzhi.com/jobs/1186244.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-01 | — |
+| **北电数智** | **[全栈研发工程师（AI4S方向）](https://jinliqiuzhi.com/jobs/1186244.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-01 | — |
 | **河南省视博电子** | **[AI应用工程师（官方ETC）](https://jinliqiuzhi.com/jobs/1188704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 郑州 | 2026-12-01 | — |
 | ↳ | **[算法工程师（联邦学习/隐私计算）](https://jinliqiuzhi.com/jobs/1188702.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 郑州 | 2026-12-01 | — |
 | **北京华大智宝电子系统** | **[AI开发工程师_智宝_金融业务部](https://jinliqiuzhi.com/jobs/1182834.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-30 | — |
@@ -164,6 +168,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **上海振华重工** | **[2027届校招研究总院实验室强化学习算法工程师(J49630)](https://jinliqiuzhi.com/jobs/1228132.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0)** | 上海 | 2026-12-28 | — |
 | **运达能源科技集团** | **[AI研发工程师（电气方向）](https://jinliqiuzhi.com/jobs/1223036.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0)** | 杭州 | 2026-12-23 | — |
 | **中国联合重型燃气轮机技术** | **[材料技术岗](https://jinliqiuzhi.com/jobs/1221988.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0)** | 北京 | 2026-12-23 | — |
 | ↳ | **[材料技术岗](https://jinliqiuzhi.com/jobs/1221872.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0)** | 北京 | 2026-12-23 | — |
@@ -178,6 +183,20 @@
 | **上海电气斯必克工程技术** | **[电控工程师（2027届）](https://jinliqiuzhi.com/jobs/1188548.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0)** | 上海 | 2026-12-01 | — |
 | **岚图汽车科技** | **[追光-动力电池系统开发](https://jinliqiuzhi.com/jobs/1188729.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0)** | 武汉 | 2026-12-01 | — |
 
+## 高性能计算工程师
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **上海振华重工** | **[2027届校招研究总院实验室算法部署工程师（深度学习模型部署方向）(J49632)](https://jinliqiuzhi.com/jobs/1228131.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-28 | — |
+| **佳都科技** | **[端侧 AI 研发工程师（2027届 深圳）](https://jinliqiuzhi.com/jobs/1226040.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-25 | — |
+| **小红书** | **[大模型推理引擎研发工程师（练习生）](https://jinliqiuzhi.com/jobs/1222798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、上海 | 2026-12-23 | — |
+| **启元实验室** | **[工程技术岗-具身模型强化学习训练框架研发工程师——具身智能方向(J10644)](https://jinliqiuzhi.com/jobs/1216700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
+| **软通动力** | **[【27届】推理服务与MLOps架构师](https://jinliqiuzhi.com/jobs/1216299.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
+| **宁德时代** | **[AI Token工厂研发工程师-博士](https://jinliqiuzhi.com/jobs/1213099.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 宁德 | 2026-12-17 | — |
+| **太初元碁** | **[AI4S研究员（27届校招）](https://jinliqiuzhi.com/jobs/1190856.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡、北京、杭州 | 2026-12-03 | — |
+| ↳ | **[AI Infra 推理部署研发工程师（27校招）](https://jinliqiuzhi.com/jobs/1190861.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-03 | — |
+| ↳ | **[深度学习系统工程师（27校招）](https://jinliqiuzhi.com/jobs/1190867.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、杭州 | 2026-12-03 | — |
+
 ## 算法研究员
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -191,19 +210,6 @@
 | **北京辰安科技** | **[博士/博士后](https://jinliqiuzhi.com/jobs/1192687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98)** | 北京 | 2026-12-04 | — |
 | **中建西南咨询顾问** | **[博士人才（双碳咨询）](https://jinliqiuzhi.com/jobs/1182725.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98)** | 成都 | 2026-11-30 | — |
 | ↳ | **[博士人才（双碳咨询）](https://jinliqiuzhi.com/jobs/1182296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98)** | 成都 | 2026-11-30 | — |
-
-## 高性能计算工程师
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **佳都科技** | **[端侧 AI 研发工程师（2027届 深圳）](https://jinliqiuzhi.com/jobs/1226040.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-25 | — |
-| **小红书** | **[大模型推理引擎研发工程师（练习生）](https://jinliqiuzhi.com/jobs/1222798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、上海 | 2026-12-23 | — |
-| **启元实验室** | **[工程技术岗-具身模型强化学习训练框架研发工程师——具身智能方向(J10644)](https://jinliqiuzhi.com/jobs/1216700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
-| **软通动力** | **[【27届】推理服务与MLOps架构师](https://jinliqiuzhi.com/jobs/1216299.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
-| **宁德时代** | **[AI Token工厂研发工程师-博士](https://jinliqiuzhi.com/jobs/1213099.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 宁德 | 2026-12-17 | — |
-| **太初元碁** | **[AI4S研究员（27届校招）](https://jinliqiuzhi.com/jobs/1190856.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡、北京、杭州 | 2026-12-03 | — |
-| ↳ | **[AI Infra 推理部署研发工程师（27校招）](https://jinliqiuzhi.com/jobs/1190861.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-03 | — |
-| ↳ | **[深度学习系统工程师（27校招）](https://jinliqiuzhi.com/jobs/1190867.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、杭州 | 2026-12-03 | — |
 
 ## SLAM算法
 
@@ -223,6 +229,7 @@
 | **上海盖姆艾尔网络科技** | **[AI 应用工程师（26-27应届）](https://jinliqiuzhi.com/jobs/1225899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=other)** | 上海 | 2026-12-25 | — |
 | **中国天辰工程** | **[人工智能工程师(000737)](https://jinliqiuzhi.com/jobs/1215183.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=other)** | 天津 | 2026-12-18 | — |
 | **五矿集团国创中心科技** | **[装备研究院-导航算法工程师(010379)](https://jinliqiuzhi.com/jobs/1213374.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=other)** | 长沙 | 2026-12-17 | — |
+| **东软睿新集团** | **[开发工程师(002244)](https://jinliqiuzhi.com/jobs/1227858.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=other)** | 大连 | 2026-12-09 | — |
 | **深圳市智显机器人科技** | **[AI Native（2027届校招）(J13870)](https://jinliqiuzhi.com/jobs/1199720.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=other)** | 北京 | 2026-12-08 | — |
 | **三一集团** | **[FDE工程师](https://jinliqiuzhi.com/jobs/1194408.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=other)** | 北京 | 2026-12-07 | — |
 | **中国—东盟信息港** | **[2027届博士后（可全职入站）](https://jinliqiuzhi.com/jobs/1192196.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=other)** | 南宁 | 2026-12-04 | — |
