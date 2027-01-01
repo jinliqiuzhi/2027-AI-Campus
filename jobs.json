@@ -1,7 +1,489 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
+    {
+      "id": 1234241,
+      "title": "小贷风险管理",
+      "company": "分期乐",
+      "brand": "分期乐",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1I4n673eF5NW4r4D1Y4vVY6C.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/lexinfintech/143951#/job/700f2b62-53b3-466c-8abd-f20294a39e71",
+      "status": "open",
+      "cities": [
+        "吉安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "吉安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "风控算法",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融工程",
+        "数学类",
+        "统计学",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上学历，统计学、数学、金融工程、计算机、经济学、信息管理等相关专业，应届毕业生。",
+      "major_requirement": "本科及以上学历，统计学、数学、金融工程、计算机、经济学、信息管理等相关专业，应届毕业生。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "SQL",
+        "数据提取与处理",
+        "Python或R",
+        "数据分析和建模基础",
+        "逻辑回归、决策树、XGBoost等常用算法"
+      ],
+      "posted_at": "2026-12-31T09:56:24",
+      "first_seen_at": "2026-12-31T21:42:36.453864",
+      "last_seen_at": "2026-12-31T21:43:45.338748"
+    },
+    {
+      "id": 1233671,
+      "title": "研发部大模型算法工程师（校招）",
+      "company": "宜宾数字产业集团",
+      "brand": "宜宾数字产业集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://xcross.sjdit.com:12443/recruit#/portal_job_detail?id=98",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "大模型算法",
+      "education_min": "master",
+      "years_min": 0.5,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "电子信息类",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "仅限2027届应届毕业生；",
+      "major_requirement": "计算机科学与技术（0812）、信息与通信工程（0810）、软件工程（0835）、电子信息（0854）等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "具备6个月及以上，下列任意一项实习和项目经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "PyTorch/TensorFlow",
+        "算法功底与软件工程基础",
+        "大模型原理",
+        "Prompt Engineering",
+        "Tool Use",
+        "Function Calling",
+        "Skills",
+        "主流模型的微调与部署方法",
+        "Linux",
+        "Docker",
+        "Git",
+        "FastAPI",
+        "模型服务及算法项目部署能力",
+        "SFT",
+        "LoRA/QLoRA",
+        "DPO/RLHF",
+        "数据集构建",
+        "指令数据清洗",
+        "模型调优与评测",
+        "增量预训练",
+        "领域继续预训练",
+        "数据配比",
+        "分布式训练（DeepSpeed / FSDP / Megatron 等）",
+        "模型量化（INT4/INT8）",
+        "蒸馏",
+        "vLLM / TensorRT-LLM 等推理加速",
+        "显存与吞吐优化",
+        "RAG",
+        "Prompt 工程",
+        "Function Calling / 工具调用",
+        "多智能体",
+        "评测体系搭建"
+      ],
+      "posted_at": "2026-12-31T09:49:00",
+      "first_seen_at": "2026-12-31T20:17:01.913514",
+      "last_seen_at": "2026-12-31T20:20:08.172930"
+    },
+    {
+      "id": 1233673,
+      "title": "技术支撑中心AIoT智能体算法工程师",
+      "company": "宜宾数字产业集团",
+      "brand": "宜宾数字产业集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://xcross.sjdit.com:12443/recruit#/portal_job_detail?id=96",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "算法工程师",
+      "education_min": "bachelor",
+      "years_min": 3,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "3_5",
+      "experience_requirement": "具备3年及以上Python或Java后端开发经验；具备硕士研究生及以上学历，工作经验可放宽至1年及以上。",
+      "graduation_years": [],
+      "accepts_fresh_grad": false,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python或Java后端开发",
+        "FastAPI",
+        "Spring Boot",
+        "高并发服务开发",
+        "AI推理服务化部署工具（Triton/TorchServe/ONNX Runtime等）",
+        "Docker",
+        "Kubernetes",
+        "微服务治理（服务发现、熔断、限流）"
+      ],
+      "posted_at": "2026-12-31T09:28:00",
+      "first_seen_at": "2026-12-31T20:17:01.913514",
+      "last_seen_at": "2026-12-31T20:19:44.706220"
+    },
+    {
+      "id": 1233676,
+      "title": "研发部高级大模型算法工程师",
+      "company": "宜宾数字产业集团",
+      "brand": "宜宾数字产业集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://xcross.sjdit.com:12443/recruit#/portal_job_detail?id=94",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "大模型算法",
+      "education_min": "master",
+      "years_min": 1,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "具备1年及以上大模型开发经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": false,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Agent智能体",
+        "RAG系统",
+        "LangChain",
+        "LlamaIndex",
+        "Python",
+        "PyTorch/TensorFlow",
+        "算法功底",
+        "软件工程基础",
+        "大模型原理",
+        "Prompt Engineering",
+        "Tool Use",
+        "Function Calling",
+        "Skills",
+        "主流模型的微调与部署方法",
+        "Linux",
+        "Docker",
+        "Git",
+        "FastAPI",
+        "模型服务及算法项目部署能力"
+      ],
+      "posted_at": "2026-12-31T09:14:00",
+      "first_seen_at": "2026-12-31T20:17:01.913514",
+      "last_seen_at": "2026-12-31T20:19:46.180157"
+    },
+    {
+      "id": 1233680,
+      "title": "解决方案部大模型训练推理优化工程师",
+      "company": "宜宾数字产业集团",
+      "brand": "宜宾数字产业集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://xcross.sjdit.com:12443/recruit#/portal_job_detail?id=89",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "高性能计算工程师",
+      "education_min": "bachelor",
+      "years_min": 3,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "3_5",
+      "experience_requirement": "具备3年及以上高性能计算、AI Infra相关经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": false,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C/C++",
+        "Python",
+        "Linux 环境开发",
+        "性能剖析工具（nsight、perf、vtune 等）",
+        "GPU/NPU 体系结构与编程模型（CUDA/ROCm/CANN 至少一种）",
+        "算子开发或优化经验",
+        "主流深度学习框架（PyTorch 等）",
+        "分布式训练机制",
+        "NCCL、RDMA、MPI 等通信技术",
+        "性能分析方法论",
+        "Profiling → 瓶颈定位 → 优化验证的闭环"
+      ],
+      "posted_at": "2026-12-31T08:14:00",
+      "first_seen_at": "2026-12-31T20:17:01.913514",
+      "last_seen_at": "2026-12-31T20:18:40.396702"
+    },
+    {
+      "id": 1233386,
+      "title": "项目工程师（人工智能、计算机等相关专业）",
+      "company": "北京中企时代科技有限公司霍林郭勒分公司",
+      "brand": "北京中企时代科技有限公司霍林郭勒分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233833517362973406",
+      "status": "open",
+      "cities": [
+        "呼和浩特"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "呼和浩特"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "算法工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "人工智能、计算机等相关专业\n计算机科学与技术类/电子与信息全类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T03:27:17",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:33:56.143765"
+    },
+    {
+      "id": 1233284,
+      "title": "项目工程师（人工智能、计算机等相关专业）",
+      "company": "北京中企时代科技有限公司霍林郭勒分公司",
+      "brand": "北京中企时代科技有限公司霍林郭勒分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233833517362973406",
+      "status": "open",
+      "cities": [
+        "呼和浩特"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "呼和浩特"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "算法工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "人工智能、计算机等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T03:27:17",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:52:53.965864"
+    },
+    {
+      "id": 1233234,
+      "title": "项目工程师（人工智能、计算机等相关专业）",
+      "company": "北京中企时代科技有限公司霍林郭勒分公司",
+      "brand": "北京中企时代科技有限公司霍林郭勒分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233833517362973406",
+      "status": "open",
+      "cities": [
+        "呼和浩特"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "呼和浩特"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "算法工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "人工智能、计算机等相关专业\n计算机科学与技术类/电子与信息全类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T03:27:17",
+      "first_seen_at": "2026-12-31T19:25:53.394574",
+      "last_seen_at": "2026-12-31T19:27:43.289704"
+    },
     {
       "id": 1231480,
       "title": "研发工程师（液压、自动化、智能化方向）",
@@ -65,65 +547,7 @@
       ],
       "posted_at": "2026-12-30T09:42:14",
       "first_seen_at": "2026-12-30T19:24:36.592207",
-      "last_seen_at": "2026-12-30T19:26:03.778577"
-    },
-    {
-      "id": 1232173,
-      "title": "助理AI工程师",
-      "company": "达瑞电子",
-      "brand": "达瑞电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YbDxDiOkQs1n6jSb3IDdr9.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://dgtarry.zhiye.com/campus/detail?jobAdId=cbdf682d-37cd-4701-a365-32ec8a636e78",
-      "status": "open",
-      "cities": [
-        "东莞"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "东莞"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "算法工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "人工智能",
-        "计算机类",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "统招本科及以上学历，人工智能、计算机科学、软件工程、应用数学等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python编程语言",
-        "视觉检测/机器学习/深度学习框架（如YOLO，OPEN CV，PyTorch, TensorFlow, Scikit-learn等）"
-      ],
-      "posted_at": "2026-12-30T01:04:10",
-      "first_seen_at": "2026-12-30T20:35:32.720267",
-      "last_seen_at": "2026-12-30T20:36:22.557930"
+      "last_seen_at": "2026-12-31T19:28:30.534153"
     },
     {
       "id": 1231326,
@@ -206,7 +630,7 @@
       ],
       "posted_at": "2026-12-29T22:05:52.630000",
       "first_seen_at": "2026-12-30T19:16:41.243905",
-      "last_seen_at": "2026-12-30T19:21:09.471397"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1231516,
@@ -268,7 +692,7 @@
       ],
       "posted_at": "2026-12-29T13:00:35",
       "first_seen_at": "2026-12-30T19:24:49.184375",
-      "last_seen_at": "2026-12-30T19:35:15.959519"
+      "last_seen_at": "2026-12-31T19:28:49.419225"
     },
     {
       "id": 1231427,
@@ -330,7 +754,7 @@
       ],
       "posted_at": "2026-12-29T13:00:35",
       "first_seen_at": "2026-12-30T19:22:31.208746",
-      "last_seen_at": "2026-12-30T19:45:17.669594"
+      "last_seen_at": "2026-12-31T19:26:45.100358"
     },
     {
       "id": 1230853,
@@ -395,7 +819,7 @@
       ],
       "posted_at": "2026-12-29T05:38:43",
       "first_seen_at": "2026-12-29T21:54:23.162109",
-      "last_seen_at": "2026-12-30T21:42:30.091607"
+      "last_seen_at": "2026-12-31T22:06:33.086600"
     },
     {
       "id": 1230827,
@@ -457,7 +881,7 @@
       ],
       "posted_at": "2026-12-29T01:13:48",
       "first_seen_at": "2026-12-29T21:46:50.101677",
-      "last_seen_at": "2026-12-30T21:35:38.105746"
+      "last_seen_at": "2026-12-31T22:00:39.589945"
     },
     {
       "id": 1229918,
@@ -527,7 +951,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:48:31.571572",
-      "last_seen_at": "2026-12-30T19:59:44.813748"
+      "last_seen_at": "2026-12-31T19:28:38.765522"
     },
     {
       "id": 1229825,
@@ -595,7 +1019,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:37:18.996809",
-      "last_seen_at": "2026-12-30T19:30:57.576279"
+      "last_seen_at": "2026-12-31T19:35:18.971238"
     },
     {
       "id": 1229288,
@@ -655,7 +1079,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:08:04.638372",
-      "last_seen_at": "2026-12-30T19:11:14.754549"
+      "last_seen_at": "2026-12-31T19:14:58.891380"
     },
     {
       "id": 1229276,
@@ -726,7 +1150,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:07:37.944847",
-      "last_seen_at": "2026-12-30T19:10:13.709478"
+      "last_seen_at": "2026-12-31T19:13:34.237925"
     },
     {
       "id": 1229275,
@@ -794,7 +1218,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:07:37.944847",
-      "last_seen_at": "2026-12-30T19:10:13.709478"
+      "last_seen_at": "2026-12-31T19:13:34.237925"
     },
     {
       "id": 1229243,
@@ -855,7 +1279,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:06:06.978683",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1229216,
@@ -926,7 +1350,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:05:06.797329",
-      "last_seen_at": "2026-12-30T19:05:07.383985"
+      "last_seen_at": "2026-12-31T19:07:08.286708"
     },
     {
       "id": 1229215,
@@ -993,7 +1417,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:05:06.797329",
-      "last_seen_at": "2026-12-30T19:05:07.383985"
+      "last_seen_at": "2026-12-31T19:07:08.286708"
     },
     {
       "id": 1229181,
@@ -1053,7 +1477,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:01:17.130055",
-      "last_seen_at": "2026-12-30T19:01:18.233478"
+      "last_seen_at": "2026-12-31T19:01:12.455981"
     },
     {
       "id": 1228130,
@@ -1130,7 +1554,7 @@
       ],
       "posted_at": "2026-12-28T10:02:32",
       "first_seen_at": "2026-12-28T20:27:24.419108",
-      "last_seen_at": "2026-12-30T19:56:59.457810"
+      "last_seen_at": "2026-12-31T20:01:04.517064"
     },
     {
       "id": 1228131,
@@ -1199,7 +1623,7 @@
       ],
       "posted_at": "2026-12-28T10:00:39",
       "first_seen_at": "2026-12-28T20:27:24.419108",
-      "last_seen_at": "2026-12-30T19:56:59.457810"
+      "last_seen_at": "2026-12-31T20:01:04.517064"
     },
     {
       "id": 1228132,
@@ -1262,7 +1686,7 @@
       ],
       "posted_at": "2026-12-28T09:56:37",
       "first_seen_at": "2026-12-28T20:27:24.419108",
-      "last_seen_at": "2026-12-30T19:56:59.457810"
+      "last_seen_at": "2026-12-31T20:01:04.517064"
     },
     {
       "id": 1227366,
@@ -1315,7 +1739,7 @@
       ],
       "posted_at": "2026-12-28T07:27:23",
       "first_seen_at": "2026-12-28T19:10:22.494639",
-      "last_seen_at": "2026-12-30T19:10:38.437199"
+      "last_seen_at": "2026-12-31T19:22:27.325756"
     },
     {
       "id": 1228823,
@@ -1383,7 +1807,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T21:16:25.466191",
-      "last_seen_at": "2026-12-30T21:02:48.171381"
+      "last_seen_at": "2026-12-31T21:09:14.551792"
     },
     {
       "id": 1227323,
@@ -1466,7 +1890,109 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T19:07:52.856869",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
+    },
+    {
+      "id": 1226974,
+      "title": "JMP-Intelligent Driving System Architecture Engineer (XC)",
+      "company": "Bosch (China) Investment Ltd.",
+      "brand": "Bosch  Investment Ltd.",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/358d1948-9f46-4ce8-8d5e-0fccbab92300",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "自动驾驶系统工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "毕业于国内外高校。",
+      "major_requirement": "计算机/人工智能/车辆工程硕士以上学历。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "智能驾驶主流一段式和世界模型方案和范式",
+        "传统感知规控链路的实际 POC 搭建",
+        "C++",
+        "Python"
+      ],
+      "posted_at": "2026-12-26T06:39:26",
+      "first_seen_at": "2026-12-26T20:41:04.125412",
+      "last_seen_at": "2026-12-31T23:34:28.811897"
+    },
+    {
+      "id": 1226900,
+      "title": "JMP-Intelligent Driving System Architecture Engineer (XC)",
+      "company": "Bosch (China) Investment Ltd.",
+      "brand": "Bosch  Investment Ltd.",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/358d1948-9f46-4ce8-8d5e-0fccbab92300",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "自动驾驶系统工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "毕业于国内外高校。",
+      "major_requirement": "计算机/人工智能/车辆工程硕士以上学历。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": false,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "智能驾驶主流一段式和世界模型方案和范式",
+        "传统感知规控链路的实际 POC 搭建",
+        "C++",
+        "Python",
+        "智驾系统驱动",
+        "从 0 到 1 的智驾车辆系统驱动"
+      ],
+      "posted_at": "2026-12-26T06:39:26",
+      "first_seen_at": "2026-12-26T19:10:37.479403",
+      "last_seen_at": "2026-12-31T20:07:55.621131"
     },
     {
       "id": 1225382,
@@ -1530,7 +2056,7 @@
       ],
       "posted_at": "2026-12-25T10:20:40",
       "first_seen_at": "2026-12-25T19:05:47.257516",
-      "last_seen_at": "2026-12-30T19:05:46.804723"
+      "last_seen_at": "2026-12-31T19:07:33.990970"
     },
     {
       "id": 1226040,
@@ -1607,7 +2133,7 @@
       ],
       "posted_at": "2026-12-25T08:22:50",
       "first_seen_at": "2026-12-25T20:11:03.693078",
-      "last_seen_at": "2026-12-30T20:08:54.375650"
+      "last_seen_at": "2026-12-31T21:30:24.032724"
     },
     {
       "id": 1226042,
@@ -1680,7 +2206,7 @@
       ],
       "posted_at": "2026-12-25T08:20:19",
       "first_seen_at": "2026-12-25T20:11:03.693078",
-      "last_seen_at": "2026-12-30T20:08:54.375650"
+      "last_seen_at": "2026-12-31T21:30:24.032724"
     },
     {
       "id": 1225420,
@@ -1751,7 +2277,7 @@
       ],
       "posted_at": "2026-12-25T05:43:37",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-30T19:07:09.574176"
+      "last_seen_at": "2026-12-31T19:09:47.542808"
     },
     {
       "id": 1225429,
@@ -1816,7 +2342,7 @@
       ],
       "posted_at": "2026-12-25T05:31:01",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-30T19:07:09.574176"
+      "last_seen_at": "2026-12-31T19:09:47.542808"
     },
     {
       "id": 1225416,
@@ -1876,7 +2402,7 @@
       ],
       "posted_at": "2026-12-25T05:26:20",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-30T19:07:09.574176"
+      "last_seen_at": "2026-12-31T19:09:47.542808"
     },
     {
       "id": 1226293,
@@ -1958,7 +2484,7 @@
       ],
       "posted_at": "2026-12-25T03:40:11",
       "first_seen_at": "2026-12-25T20:48:26.498557",
-      "last_seen_at": "2026-12-30T20:59:21.508378"
+      "last_seen_at": "2026-12-31T23:39:00.452323"
     },
     {
       "id": 1225958,
@@ -2022,7 +2548,7 @@
       ],
       "posted_at": "2026-12-25T02:49:10",
       "first_seen_at": "2026-12-25T19:59:26.600514",
-      "last_seen_at": "2026-12-30T19:56:59.457810"
+      "last_seen_at": "2026-12-31T20:01:04.517064"
     },
     {
       "id": 1225899,
@@ -2086,7 +2612,7 @@
       ],
       "posted_at": "2026-12-25T01:04:36.022000",
       "first_seen_at": "2026-12-25T19:39:35.095186",
-      "last_seen_at": "2026-12-30T19:43:34.987531"
+      "last_seen_at": "2026-12-31T19:41:51.316303"
     },
     {
       "id": 1225018,
@@ -2143,7 +2669,7 @@
       ],
       "posted_at": "2026-12-24T10:26:19",
       "first_seen_at": "2026-12-24T21:30:32.539456",
-      "last_seen_at": "2026-12-30T21:09:04.726565"
+      "last_seen_at": "2026-12-31T21:29:29.730567"
     },
     {
       "id": 1230984,
@@ -2266,7 +2792,7 @@
       ],
       "posted_at": "2026-12-23T22:35:17.319000",
       "first_seen_at": "2026-12-28T19:21:39.055812",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1224011,
@@ -2336,7 +2862,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:31:18.958444",
-      "last_seen_at": "2026-12-30T19:30:57.576279"
+      "last_seen_at": "2026-12-31T19:35:18.971238"
     },
     {
       "id": 1223652,
@@ -2408,7 +2934,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:07:50.138509",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1222626,
@@ -2467,7 +2993,7 @@
       ],
       "posted_at": "2026-12-23T12:32:45",
       "first_seen_at": "2026-12-23T20:30:52.252859",
-      "last_seen_at": "2026-12-30T20:27:17.552380"
+      "last_seen_at": "2026-12-31T20:44:43.842338"
     },
     {
       "id": 1222104,
@@ -2516,7 +3042,7 @@
       ],
       "posted_at": "2026-12-23T08:40:30.738000",
       "first_seen_at": "2026-12-23T19:33:09.002363",
-      "last_seen_at": "2026-12-30T20:04:22.213842"
+      "last_seen_at": "2026-12-31T19:33:05.347496"
     },
     {
       "id": 1221964,
@@ -2571,7 +3097,7 @@
       ],
       "posted_at": "2026-12-23T07:26:06",
       "first_seen_at": "2026-12-23T19:24:22.316761",
-      "last_seen_at": "2026-12-30T19:26:21.033432"
+      "last_seen_at": "2026-12-31T19:30:37.015035"
     },
     {
       "id": 1221952,
@@ -2626,7 +3152,7 @@
       ],
       "posted_at": "2026-12-23T07:26:06",
       "first_seen_at": "2026-12-23T19:23:47.252411",
-      "last_seen_at": "2026-12-30T19:25:41.197339"
+      "last_seen_at": "2026-12-31T19:29:38.008414"
     },
     {
       "id": 1221846,
@@ -2682,7 +3208,7 @@
       ],
       "posted_at": "2026-12-23T07:26:06",
       "first_seen_at": "2026-12-23T19:21:04.882829",
-      "last_seen_at": "2026-12-30T19:23:06.747472"
+      "last_seen_at": "2026-12-31T19:26:48.676928"
     },
     {
       "id": 1221962,
@@ -2747,7 +3273,7 @@
       ],
       "posted_at": "2026-12-23T07:23:11",
       "first_seen_at": "2026-12-23T19:24:22.316761",
-      "last_seen_at": "2026-12-30T19:26:21.033432"
+      "last_seen_at": "2026-12-31T19:30:37.015035"
     },
     {
       "id": 1221950,
@@ -2811,7 +3337,7 @@
       ],
       "posted_at": "2026-12-23T07:23:11",
       "first_seen_at": "2026-12-23T19:23:47.252411",
-      "last_seen_at": "2026-12-30T19:25:41.197339"
+      "last_seen_at": "2026-12-31T19:29:38.008414"
     },
     {
       "id": 1221980,
@@ -2888,7 +3414,7 @@
       ],
       "posted_at": "2026-12-23T06:15:42",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1221862,
@@ -2966,7 +3492,7 @@
       ],
       "posted_at": "2026-12-23T06:15:42",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1222079,
@@ -3027,7 +3553,7 @@
       ],
       "posted_at": "2026-12-23T06:08:38",
       "first_seen_at": "2026-12-23T19:28:50.606308",
-      "last_seen_at": "2026-12-30T19:28:59.484817"
+      "last_seen_at": "2026-12-31T19:16:47.454881"
     },
     {
       "id": 1223036,
@@ -3089,7 +3615,7 @@
       ],
       "posted_at": "2026-12-23T06:08:03",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1222798,
@@ -3154,7 +3680,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:42:41.704143",
-      "last_seen_at": "2026-12-30T20:56:42.225981"
+      "last_seen_at": "2026-12-31T20:57:09.948774"
     },
     {
       "id": 1221988,
@@ -3223,7 +3749,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1221872,
@@ -3298,7 +3824,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1220771,
@@ -3371,7 +3897,7 @@
       ],
       "posted_at": "2026-12-22T08:30:37",
       "first_seen_at": "2026-12-22T20:28:21.914421",
-      "last_seen_at": "2026-12-30T20:12:25.850735"
+      "last_seen_at": "2026-12-31T20:27:45.506081"
     },
     {
       "id": 1219468,
@@ -3431,7 +3957,7 @@
       ],
       "posted_at": "2026-12-21T18:04:19",
       "first_seen_at": "2026-12-21T22:40:44.924617",
-      "last_seen_at": "2026-12-30T22:40:34.173767"
+      "last_seen_at": "2026-12-31T23:06:43.172488"
     },
     {
       "id": 1218023,
@@ -3498,7 +4024,7 @@
       ],
       "posted_at": "2026-12-21T08:43:38",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-30T19:30:22.768169"
+      "last_seen_at": "2026-12-31T19:31:54.312524"
     },
     {
       "id": 1217541,
@@ -3583,7 +4109,7 @@
       ],
       "posted_at": "2026-12-21T03:02:41",
       "first_seen_at": "2026-12-21T19:17:14.640377",
-      "last_seen_at": "2026-12-30T19:19:17.472217"
+      "last_seen_at": "2026-12-31T19:23:14.637076"
     },
     {
       "id": 1217285,
@@ -3661,7 +4187,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1216639,
@@ -3737,7 +4263,7 @@
       ],
       "posted_at": "2026-12-18T08:46:16",
       "first_seen_at": "2026-12-18T21:37:39.756978",
-      "last_seen_at": "2026-12-30T21:39:02.939739"
+      "last_seen_at": "2026-12-31T22:05:01.931368"
     },
     {
       "id": 1216698,
@@ -3797,7 +4323,7 @@
       ],
       "posted_at": "2026-12-18T07:00:39",
       "first_seen_at": "2026-12-18T22:04:21.515052",
-      "last_seen_at": "2026-12-30T22:03:21.870684"
+      "last_seen_at": "2026-12-31T22:28:36.756798"
     },
     {
       "id": 1215183,
@@ -3853,7 +4379,7 @@
       ],
       "posted_at": "2026-12-18T06:58:42",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-30T19:07:05.655810"
+      "last_seen_at": "2026-12-31T19:09:33.237905"
     },
     {
       "id": 1216699,
@@ -3918,7 +4444,7 @@
       ],
       "posted_at": "2026-12-18T06:39:08",
       "first_seen_at": "2026-12-18T22:04:21.515052",
-      "last_seen_at": "2026-12-30T22:03:21.870684"
+      "last_seen_at": "2026-12-31T22:28:36.756798"
     },
     {
       "id": 1216700,
@@ -3982,7 +4508,7 @@
       ],
       "posted_at": "2026-12-18T06:23:40",
       "first_seen_at": "2026-12-18T22:04:21.515052",
-      "last_seen_at": "2026-12-30T22:03:21.870684"
+      "last_seen_at": "2026-12-31T22:28:36.756798"
     },
     {
       "id": 1216696,
@@ -4050,7 +4576,7 @@
       ],
       "posted_at": "2026-12-18T06:08:00",
       "first_seen_at": "2026-12-18T22:04:21.515052",
-      "last_seen_at": "2026-12-30T22:03:21.870684"
+      "last_seen_at": "2026-12-31T22:28:36.756798"
     },
     {
       "id": 1216302,
@@ -4114,7 +4640,7 @@
       ],
       "posted_at": "2026-12-18T03:26:45",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-30T20:58:44.486662"
+      "last_seen_at": "2026-12-31T21:12:22.885399"
     },
     {
       "id": 1216299,
@@ -4176,7 +4702,7 @@
       ],
       "posted_at": "2026-12-18T03:25:37",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-30T20:58:44.486662"
+      "last_seen_at": "2026-12-31T21:12:22.885399"
     },
     {
       "id": 1215621,
@@ -4248,7 +4774,7 @@
       ],
       "posted_at": "2026-12-18T00:24:26.893000",
       "first_seen_at": "2026-12-18T19:36:19.274742",
-      "last_seen_at": "2026-12-30T19:40:12.320638"
+      "last_seen_at": "2026-12-31T19:39:18.846004"
     },
     {
       "id": 1215616,
@@ -4318,7 +4844,7 @@
       ],
       "posted_at": "2026-12-18T00:24:26.893000",
       "first_seen_at": "2026-12-18T19:35:56.310507",
-      "last_seen_at": "2026-12-30T19:39:50.565626"
+      "last_seen_at": "2026-12-31T19:38:40.822479"
     },
     {
       "id": 1215622,
@@ -4388,7 +4914,7 @@
       ],
       "posted_at": "2026-12-17T19:21:23.353000",
       "first_seen_at": "2026-12-18T19:36:19.274742",
-      "last_seen_at": "2026-12-30T19:40:12.320638"
+      "last_seen_at": "2026-12-31T19:39:18.846004"
     },
     {
       "id": 1215617,
@@ -4454,7 +4980,7 @@
       ],
       "posted_at": "2026-12-17T19:21:23.353000",
       "first_seen_at": "2026-12-18T19:35:56.310507",
-      "last_seen_at": "2026-12-30T19:39:50.565626"
+      "last_seen_at": "2026-12-31T19:38:40.822479"
     },
     {
       "id": 1215336,
@@ -4537,7 +5063,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1215190,
@@ -4617,7 +5143,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-30T19:07:05.655810"
+      "last_seen_at": "2026-12-31T19:09:33.237905"
     },
     {
       "id": 1215096,
@@ -4686,7 +5212,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1213374,
@@ -4758,7 +5284,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-30T19:14:36.651814"
+      "last_seen_at": "2026-12-31T19:22:33.874572"
     },
     {
       "id": 1213372,
@@ -4823,7 +5349,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-30T19:14:36.651814"
+      "last_seen_at": "2026-12-31T19:22:33.874572"
     },
     {
       "id": 1213285,
@@ -4894,7 +5420,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:10:38.264286",
-      "last_seen_at": "2026-12-30T19:13:25.740199"
+      "last_seen_at": "2026-12-31T19:36:05.497071"
     },
     {
       "id": 1213283,
@@ -4958,7 +5484,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:10:38.264286",
-      "last_seen_at": "2026-12-30T19:13:25.740199"
+      "last_seen_at": "2026-12-31T19:36:05.497071"
     },
     {
       "id": 1213282,
@@ -5022,7 +5548,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:10:38.264286",
-      "last_seen_at": "2026-12-30T19:13:25.740199"
+      "last_seen_at": "2026-12-31T19:36:05.497071"
     },
     {
       "id": 1214482,
@@ -5088,7 +5614,7 @@
       ],
       "posted_at": "2026-12-17T04:20:00",
       "first_seen_at": "2026-12-17T20:28:52.586050",
-      "last_seen_at": "2026-12-30T20:30:59.047771"
+      "last_seen_at": "2026-12-31T20:46:39.299017"
     },
     {
       "id": 1213099,
@@ -5159,7 +5685,7 @@
       ],
       "posted_at": "2026-12-17T01:39:50",
       "first_seen_at": "2026-12-17T19:02:54.738632",
-      "last_seen_at": "2026-12-30T19:03:29.698651"
+      "last_seen_at": "2026-12-31T19:03:55.925408"
     },
     {
       "id": 1213182,
@@ -5232,7 +5758,7 @@
       ],
       "posted_at": "2026-12-16T18:48:36.786000",
       "first_seen_at": "2026-12-17T19:06:49.537358",
-      "last_seen_at": "2026-12-30T19:09:56.064886"
+      "last_seen_at": "2026-12-31T19:11:17.428119"
     },
     {
       "id": 1212519,
@@ -5296,7 +5822,7 @@
       ],
       "posted_at": "2026-12-16T09:47:41",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-30T20:58:44.486662"
+      "last_seen_at": "2026-12-31T21:12:22.885399"
     },
     {
       "id": 1210306,
@@ -5354,7 +5880,7 @@
       ],
       "posted_at": "2026-12-15T12:32:42",
       "first_seen_at": "2026-12-15T20:54:42.516753",
-      "last_seen_at": "2026-12-30T21:05:18.040969"
+      "last_seen_at": "2026-12-31T21:07:04.756744"
     },
     {
       "id": 1209293,
@@ -5418,7 +5944,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-30T19:25:09.965476"
+      "last_seen_at": "2026-12-31T19:29:03.977277"
     },
     {
       "id": 1209269,
@@ -5473,7 +5999,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-30T19:25:09.965476"
+      "last_seen_at": "2026-12-31T19:29:03.977277"
     },
     {
       "id": 1210799,
@@ -5531,7 +6057,7 @@
       ],
       "posted_at": "2026-12-15T09:09:50",
       "first_seen_at": "2026-12-15T21:46:20.493316",
-      "last_seen_at": "2026-12-30T21:34:33.907264"
+      "last_seen_at": "2026-12-31T21:58:43.600388"
     },
     {
       "id": 1208808,
@@ -5587,7 +6113,7 @@
       ],
       "posted_at": "2026-12-15T02:55:31",
       "first_seen_at": "2026-12-15T19:15:16.340931",
-      "last_seen_at": "2026-12-30T19:15:06.473007"
+      "last_seen_at": "2026-12-31T19:13:06.067700"
     },
     {
       "id": 1210889,
@@ -5653,7 +6179,7 @@
       ],
       "posted_at": "2026-12-15T02:24:54",
       "first_seen_at": "2026-12-15T22:16:21.925621",
-      "last_seen_at": "2026-12-30T22:34:53.977602"
+      "last_seen_at": "2026-12-31T22:58:22.347520"
     },
     {
       "id": 1210955,
@@ -5727,7 +6253,7 @@
       ],
       "posted_at": "2026-12-15T01:41:46",
       "first_seen_at": "2026-12-15T22:32:53.067128",
-      "last_seen_at": "2026-12-30T22:38:43.519792"
+      "last_seen_at": "2026-12-31T23:04:23.596088"
     },
     {
       "id": 1209383,
@@ -5791,7 +6317,7 @@
       ],
       "posted_at": "2026-12-15T01:37:55.222000",
       "first_seen_at": "2026-12-15T19:28:03.429138",
-      "last_seen_at": "2026-12-30T19:29:50.503035"
+      "last_seen_at": "2026-12-31T19:29:14.089958"
     },
     {
       "id": 1210301,
@@ -5845,7 +6371,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1208727,
@@ -5924,7 +6450,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:13:39.862213",
-      "last_seen_at": "2026-12-30T19:13:31.101577"
+      "last_seen_at": "2026-12-31T19:17:24.725084"
     },
     {
       "id": 1208682,
@@ -6004,7 +6530,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:11:20.209544",
-      "last_seen_at": "2026-12-30T19:07:17.976828"
+      "last_seen_at": "2026-12-31T19:08:57.856414"
     },
     {
       "id": 1207905,
@@ -6103,7 +6629,7 @@
       ],
       "posted_at": "2026-12-14T06:27:55",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1208308,
@@ -6167,7 +6693,7 @@
       ],
       "posted_at": "2026-12-14T01:35:27",
       "first_seen_at": "2026-12-14T22:13:04.211961",
-      "last_seen_at": "2026-12-30T22:10:41.449348"
+      "last_seen_at": "2026-12-31T22:35:17.699619"
     },
     {
       "id": 1207145,
@@ -6356,7 +6882,7 @@
       ],
       "posted_at": "2026-12-11T11:12:52",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-30T22:14:06.747445"
+      "last_seen_at": "2026-12-31T22:36:29.740024"
     },
     {
       "id": 1205848,
@@ -6410,7 +6936,7 @@
       ],
       "posted_at": "2026-12-11T11:03:14",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-30T22:14:06.747445"
+      "last_seen_at": "2026-12-31T22:36:29.740024"
     },
     {
       "id": 1205578,
@@ -6480,7 +7006,7 @@
       ],
       "posted_at": "2026-12-11T07:00:20",
       "first_seen_at": "2026-12-11T21:59:05.721820",
-      "last_seen_at": "2026-12-30T21:04:01.680728"
+      "last_seen_at": "2026-12-31T23:52:56.558275"
     },
     {
       "id": 1205773,
@@ -6590,7 +7116,7 @@
       ],
       "posted_at": "2026-12-11T06:47:21",
       "first_seen_at": "2026-12-12T02:36:59.810900",
-      "last_seen_at": "2026-12-30T22:01:12.279258"
+      "last_seen_at": "2026-12-31T22:28:08.791924"
     },
     {
       "id": 1203652,
@@ -6657,7 +7183,7 @@
       ],
       "posted_at": "2026-12-11T06:04:11",
       "first_seen_at": "2026-12-11T14:42:56.506742",
-      "last_seen_at": "2026-12-30T20:04:48.867680"
+      "last_seen_at": "2026-12-31T20:09:55.871625"
     },
     {
       "id": 1204204,
@@ -6724,7 +7250,7 @@
       ],
       "posted_at": "2026-12-11T05:50:51",
       "first_seen_at": "2026-12-11T19:28:22.125137",
-      "last_seen_at": "2026-12-30T21:00:44.287565"
+      "last_seen_at": "2026-12-31T21:08:45.452517"
     },
     {
       "id": 1207906,
@@ -6811,7 +7337,7 @@
       ],
       "posted_at": "2026-12-11T01:54:50",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1205219,
@@ -6878,7 +7404,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1205729,
@@ -6945,7 +7471,7 @@
       ],
       "posted_at": "2026-12-10T08:46:50",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-30T21:46:43.202029"
+      "last_seen_at": "2026-12-31T22:12:37.979526"
     },
     {
       "id": 1202280,
@@ -7010,7 +7536,7 @@
       ],
       "posted_at": "2026-12-10T07:24:00",
       "first_seen_at": "2026-12-10T20:15:57.787421",
-      "last_seen_at": "2026-12-30T20:04:23.084264"
+      "last_seen_at": "2026-12-31T20:13:04.140738"
     },
     {
       "id": 1202836,
@@ -7107,7 +7633,7 @@
       ],
       "posted_at": "2026-12-10T06:24:47",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1202097,
@@ -7177,7 +7703,7 @@
       ],
       "posted_at": "2026-12-10T05:57:39",
       "first_seen_at": "2026-12-10T19:47:02.926833",
-      "last_seen_at": "2026-12-30T19:17:05.931320"
+      "last_seen_at": "2026-12-31T19:21:05.185426"
     },
     {
       "id": 1201591,
@@ -7245,7 +7771,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:05:55.915689",
-      "last_seen_at": "2026-12-30T19:07:31.142646"
+      "last_seen_at": "2026-12-31T19:09:15.387174"
     },
     {
       "id": 1199287,
@@ -7316,7 +7842,7 @@
       ],
       "posted_at": "2026-12-09T08:31:26",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-30T19:24:42.558560"
+      "last_seen_at": "2026-12-31T19:28:38.179068"
     },
     {
       "id": 1201179,
@@ -7384,7 +7910,7 @@
       ],
       "posted_at": "2026-12-09T07:27:32",
       "first_seen_at": "2026-12-09T21:33:57.906543",
-      "last_seen_at": "2026-12-30T20:46:24.181595"
+      "last_seen_at": "2026-12-31T21:02:22.978071"
     },
     {
       "id": 1227858,
@@ -7435,7 +7961,7 @@
       "skills": [],
       "posted_at": "2026-12-09T05:07:17",
       "first_seen_at": "2026-12-28T19:48:42.728629",
-      "last_seen_at": "2026-12-30T20:01:54.429110"
+      "last_seen_at": "2026-12-31T20:00:04.457183"
     },
     {
       "id": 1198816,
@@ -7502,7 +8028,7 @@
       ],
       "posted_at": "2026-12-09T03:27:30",
       "first_seen_at": "2026-12-09T19:06:07.869037",
-      "last_seen_at": "2026-12-30T19:07:23.657181"
+      "last_seen_at": "2026-12-31T19:09:55.944848"
     },
     {
       "id": 1200674,
@@ -7566,7 +8092,7 @@
       ],
       "posted_at": "2026-12-09T02:12:32",
       "first_seen_at": "2026-12-09T20:56:50.452255",
-      "last_seen_at": "2026-12-30T19:56:59.457810"
+      "last_seen_at": "2026-12-31T20:01:04.517064"
     },
     {
       "id": 1200891,
@@ -7627,7 +8153,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1196558,
@@ -7684,7 +8210,7 @@
       ],
       "posted_at": "2026-12-08T06:49:21",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-30T19:09:56.502755"
+      "last_seen_at": "2026-12-31T19:13:12.636959"
     },
     {
       "id": 1199720,
@@ -7747,7 +8273,7 @@
       ],
       "posted_at": "2026-12-08T05:48:49",
       "first_seen_at": "2026-12-09T19:47:12.856151",
-      "last_seen_at": "2026-12-30T22:18:31.929214"
+      "last_seen_at": "2026-12-31T22:40:26.942411"
     },
     {
       "id": 1197633,
@@ -7806,7 +8332,7 @@
       ],
       "posted_at": "2026-12-08T03:25:44",
       "first_seen_at": "2026-12-08T20:10:56.828455",
-      "last_seen_at": "2026-12-30T21:27:05.557885"
+      "last_seen_at": "2026-12-31T21:47:16.934202"
     },
     {
       "id": 1196532,
@@ -7866,7 +8392,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:59.427995",
-      "last_seen_at": "2026-12-30T19:11:14.754549"
+      "last_seen_at": "2026-12-31T19:14:58.891380"
     },
     {
       "id": 1196340,
@@ -7927,7 +8453,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:01:08.559577",
-      "last_seen_at": "2026-12-30T19:01:18.233478"
+      "last_seen_at": "2026-12-31T19:01:12.455981"
     },
     {
       "id": 1196950,
@@ -8011,7 +8537,7 @@
       ],
       "posted_at": "2026-12-07T07:20:11",
       "first_seen_at": "2026-12-08T19:27:38.671184",
-      "last_seen_at": "2026-12-30T21:06:08.986872"
+      "last_seen_at": "2026-12-31T21:25:56.384332"
     },
     {
       "id": 1194408,
@@ -8069,7 +8595,7 @@
       ],
       "posted_at": "2026-12-07T07:12:31",
       "first_seen_at": "2026-12-07T19:11:06.356059",
-      "last_seen_at": "2026-12-30T22:03:03.097423"
+      "last_seen_at": "2026-12-31T22:27:21.016730"
     },
     {
       "id": 1194779,
@@ -8144,7 +8670,7 @@
       ],
       "posted_at": "2026-12-07T05:15:43",
       "first_seen_at": "2026-12-07T19:29:51.999785",
-      "last_seen_at": "2026-12-30T21:10:55.725056"
+      "last_seen_at": "2027-01-01T00:18:16.281539"
     },
     {
       "id": 1197854,
@@ -8224,7 +8750,7 @@
       ],
       "posted_at": "2026-12-07T01:39:04",
       "first_seen_at": "2026-12-08T20:21:58.219857",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1195853,
@@ -8300,7 +8826,7 @@
       ],
       "posted_at": "2026-12-07T01:12:23",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1195854,
@@ -8373,7 +8899,7 @@
       ],
       "posted_at": "2026-12-07T01:11:45",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1197017,
@@ -8440,7 +8966,7 @@
       ],
       "posted_at": "2026-12-06T17:45:26.095000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1193994,
@@ -8516,7 +9042,7 @@
       ],
       "posted_at": "2026-12-05T01:56:38",
       "first_seen_at": "2026-12-05T21:22:14.328328",
-      "last_seen_at": "2026-12-30T21:44:36.447225"
+      "last_seen_at": "2026-12-31T22:08:35.408230"
     },
     {
       "id": 1193523,
@@ -8584,66 +9110,7 @@
       ],
       "posted_at": "2026-12-04T09:44:43",
       "first_seen_at": "2026-12-04T21:46:47.478442",
-      "last_seen_at": "2026-12-30T22:16:30.417548"
-    },
-    {
-      "id": 1192687,
-      "title": "博士/博士后",
-      "company": "北京辰安科技股份有限公司",
-      "brand": "北京辰安科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2f1rP83oPbGc4uHDQv845sm.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229911697815503708",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "算法研究员",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "博士学历，计算机等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 20000,
-      "salary_max": 25000,
-      "skills": [
-        "常用数据结构和算法",
-        "面向对象编程",
-        "常见的架构及设计模式",
-        "计算机算法语言，如python、c++等",
-        "算法模型建模及算法实现能力",
-        "主流Deep Learning框架"
-      ],
-      "posted_at": "2026-12-03T16:00:00",
-      "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T22:39:00.050521"
     },
     {
       "id": 1192196,
@@ -8707,7 +9174,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:35:11.880382",
-      "last_seen_at": "2026-12-30T19:27:24.250953"
+      "last_seen_at": "2026-12-31T19:31:17.273621"
     },
     {
       "id": 1192195,
@@ -8782,7 +9249,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:35:11.880382",
-      "last_seen_at": "2026-12-30T19:27:24.250953"
+      "last_seen_at": "2026-12-31T19:31:17.273621"
     },
     {
       "id": 1190228,
@@ -8843,7 +9310,7 @@
       ],
       "posted_at": "2026-12-03T06:01:06",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1191149,
@@ -8915,7 +9382,7 @@
       ],
       "posted_at": "2026-12-03T05:43:11",
       "first_seen_at": "2026-12-03T19:23:15.799908",
-      "last_seen_at": "2026-12-30T21:11:20.881228"
+      "last_seen_at": "2027-01-01T00:19:23.717918"
     },
     {
       "id": 1191052,
@@ -8986,7 +9453,7 @@
       ],
       "posted_at": "2026-12-03T05:43:11",
       "first_seen_at": "2026-12-03T19:15:03.927336",
-      "last_seen_at": "2026-12-30T21:10:55.725056"
+      "last_seen_at": "2027-01-01T00:18:16.281539"
     },
     {
       "id": 1191151,
@@ -9050,7 +9517,7 @@
       ],
       "posted_at": "2026-12-03T05:37:13",
       "first_seen_at": "2026-12-03T19:23:15.799908",
-      "last_seen_at": "2026-12-30T21:11:20.881228"
+      "last_seen_at": "2027-01-01T00:19:23.717918"
     },
     {
       "id": 1191054,
@@ -9115,7 +9582,7 @@
       ],
       "posted_at": "2026-12-03T05:37:13",
       "first_seen_at": "2026-12-03T19:15:03.927336",
-      "last_seen_at": "2026-12-30T21:10:55.725056"
+      "last_seen_at": "2027-01-01T00:18:16.281539"
     },
     {
       "id": 1194323,
@@ -9250,7 +9717,7 @@
       ],
       "posted_at": "2026-12-03T04:31:08.304000",
       "first_seen_at": "2026-12-03T16:15:28.090849",
-      "last_seen_at": "2026-12-30T19:13:50.734556"
+      "last_seen_at": "2026-12-31T19:14:26.567634"
     },
     {
       "id": 1190856,
@@ -9328,7 +9795,7 @@
       ],
       "posted_at": "2026-12-03T03:20:23",
       "first_seen_at": "2026-12-03T19:04:16.153278",
-      "last_seen_at": "2026-12-30T20:45:14.793799"
+      "last_seen_at": "2026-12-31T22:58:20.759612"
     },
     {
       "id": 1190861,
@@ -9393,7 +9860,7 @@
       ],
       "posted_at": "2026-12-03T03:15:04",
       "first_seen_at": "2026-12-03T19:04:16.153278",
-      "last_seen_at": "2026-12-30T20:45:14.793799"
+      "last_seen_at": "2026-12-31T22:58:20.759612"
     },
     {
       "id": 1185648,
@@ -9456,7 +9923,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1185633,
@@ -9513,7 +9980,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1184026,
@@ -9575,7 +10042,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-30T19:05:46.641298"
+      "last_seen_at": "2026-12-31T19:08:00.842621"
     },
     {
       "id": 1184019,
@@ -9627,7 +10094,7 @@
       "skills": [],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-30T19:05:46.641298"
+      "last_seen_at": "2026-12-31T19:08:00.842621"
     },
     {
       "id": 1184016,
@@ -9685,7 +10152,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-30T19:05:46.641298"
+      "last_seen_at": "2026-12-31T19:08:00.842621"
     },
     {
       "id": 1190867,
@@ -9754,7 +10221,7 @@
       ],
       "posted_at": "2026-12-03T03:07:23",
       "first_seen_at": "2026-12-03T19:04:16.153278",
-      "last_seen_at": "2026-12-30T20:45:14.793799"
+      "last_seen_at": "2026-12-31T22:58:20.759612"
     },
     {
       "id": 1188574,
@@ -9808,7 +10275,7 @@
       ],
       "posted_at": "2026-12-03T02:02:46",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1188577,
@@ -9877,397 +10344,7 @@
       ],
       "posted_at": "2026-12-03T02:01:35",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1190478,
-      "title": "【校招】数学研究级推理青年研究员",
-      "company": "上海人工智能实验室",
-      "brand": "上海人工智能实验室",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1IQ5QS2puQE9tuCbSxu3PS.png",
-      "company_tags": [],
-      "url": "https://www.shlab.org.cn/joinus/detail/7714896286219372851?mode=campus",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "数学与应用数学",
-        "统计学类",
-        "人工智能",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "数学、计算机科学、人工智能、统计、电子工程等相关专业优先，数学或计算机方向博士优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "扎实的数学基础和较强的数学推理能力",
-        "纯数学、应用数学或数学计算研究",
-        "大模型后训练",
-        "强化学习",
-        "智能体相关技术",
-        "文本强化学习",
-        "环境反馈强化学习",
-        "奖励建模",
-        "过程监督",
-        "Python",
-        "PyTorch",
-        "科研编程和实验分析能力",
-        "论文阅读",
-        "问题抽象",
-        "算法设计",
-        "结果分析能力"
-      ],
-      "posted_at": "2026-12-02T16:00:00",
-      "first_seen_at": "2026-12-03T18:49:59.200194",
-      "last_seen_at": "2026-12-30T21:16:24.471317"
-    },
-    {
-      "id": 1188097,
-      "title": "人工智能",
-      "company": "中国计量科学研究院",
-      "brand": "中国计量科学研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/14AmXI2RkLR73lo8iH2zSRY1.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229773409565803148",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "图像算法",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "公共事业",
-        "政府/事业单位"
-      ],
-      "majors": [
-        "数学类",
-        "物理学类",
-        "计算机科学与技术",
-        "医学影像学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "计算机科学与技术、医学影像学、仪器科学与技术、信息电子、数学、物理、光学、光学工程等",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1187305,
-      "title": "【蚂蚁星】大模型辅助漏洞挖掘-智能体方向-27届",
-      "company": "蚂蚁集团",
-      "brand": "蚂蚁集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kkEYj10jcyW1yWGQz15v8DU.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://talent.antgroup.com/campus-position?positionId=261202013169489",
-      "status": "open",
-      "cities": [
-        "北京",
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "【蚂蚁星】大模型辅助漏洞挖掘-智能体方向-27届",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "漏洞挖掘",
-        "LLM Agent",
-        "Python 等编程语言",
-        "工程实现能力"
-      ],
-      "posted_at": "2026-12-02T11:26:33",
-      "first_seen_at": "2026-12-03T17:29:35.117076",
-      "last_seen_at": "2026-12-30T20:04:23.084264"
-    },
-    {
-      "id": 1213687,
-      "title": "智慧水务标准与智能体研发高级工程师——智慧水务分公司（2027届应届毕业生）",
-      "company": "中国市政工程华北设计研究总院有限公司",
-      "brand": "中国市政工程华北设计研究总院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2gtmMm3wl3Gx3tSiNl3R9j3i.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231823304090978296",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "人工智能",
-        "计算机科学与技术",
-        "给排水科学与工程",
-        "环境工程"
-      ],
-      "graduation_requirement": "智慧水务标准与智能体研发高级工程师——智慧水务分公司（2027届应届毕业生）",
-      "major_requirement": "硕士研究生及以上学历，给排水科学与工程、市政工程、环境工程、水利工程、计算机科学与技术、人工智能及相关专业，重点院校毕业、具备水务专业背景或智慧水务相关研究经历者优先。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "水务专业基础",
-        "城镇供水、排水或污水处理系统的组成、运行原理及管理业务",
-        "水厂、泵站、管网、污水处理厂等设施的运行特点",
-        "监测感知、数据管理、专业模型、运行调度等智慧水务典型应用场景",
-        "标准编制与文字编写能力",
-        "技术资料调研",
-        "技术路线研究",
-        "标准条文编写",
-        "研究报告编制",
-        "大语言模型",
-        "检索增强生成（RAG）",
-        "知识图谱",
-        "智能体",
-        "工作流编排",
-        "Python编程基础",
-        "数据处理",
-        "模型调用",
-        "应用原型开发"
-      ],
-      "posted_at": "2026-12-02T09:40:03",
-      "first_seen_at": "2026-12-17T19:24:21.479461",
-      "last_seen_at": "2026-12-30T19:27:07.606917"
-    },
-    {
-      "id": 1186193,
-      "title": "资深AI算法研究员——智慧水务分公司（2027届应届毕业生）",
-      "company": "中国市政工程华北设计研究总院有限公司",
-      "brand": "中国市政工程华北设计研究总院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2gtmMm3wl3Gx3tSiNl3R9j3i.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229667357595799563",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "地理信息科学",
-        "人工智能",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": "资深AI算法研究员——智慧水务分公司（2027届应届毕业生）",
-      "major_requirement": "博士学历，计算机科学与技术、人工智能、地理信息科学及相关交叉专业毕业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大模型",
-        "知识图谱",
-        "图神经网络",
-        "时序预测",
-        "强化学习",
-        "多智能体",
-        "科学机器学习",
-        "Python（PyTorch）",
-        "算法框架",
-        "模型训练",
-        "推理优化",
-        "实验设计",
-        "算法复现",
-        "数理基础"
-      ],
-      "posted_at": "2026-12-02T09:40:03",
-      "first_seen_at": "2026-12-03T16:37:54.334050",
-      "last_seen_at": "2026-12-30T19:27:07.606917"
-    },
-    {
-      "id": 1185219,
-      "title": "智驾系统开发工程师【2027博士招聘】",
-      "company": "一汽解放",
-      "brand": "一汽解放",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b0f7b07a7d983ea54089d9c&recruitType=1",
-      "status": "open",
-      "cities": [
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "规控算法",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "车辆工程",
-        "计算机类"
-      ],
-      "graduation_requirement": "智驾系统开发工程师【2027博士招聘】\n【毕业资质】按规定学制如期取得毕业证和学位证书",
-      "major_requirement": "【需求专业】车辆工程、计算机等",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语六级425分及以上"
-      ],
-      "posted_at": "2026-12-02T01:57:25",
-      "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-30T20:02:24.551700"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     }
   ]
 }
